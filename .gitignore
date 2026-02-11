@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+
+# Dependencies
+node_modules/
+
+# Build output
+dist
+dist-types
+dist-scalprum
+dist-dynamic
+
+# Local AI Assistant rules
+.cursor/rules/*.local.mdc
+.rulesync/**/*.local.md
+.claude/**/*.local.md
+.claude/settings.local.json
